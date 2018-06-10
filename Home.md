@@ -15,7 +15,7 @@ Those tools are needed to run the template on your machine locally. We use this 
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/1.jpg)
 
-3. On the challenge's website (fashion-gen.com), login to your account and click on `Submit` in the navigation bar.
+3. On the challenge's website ([fashion-gen.com](http://www.fashion-gen.com)), login to your account and click on [Submit](http://www.fashion-gen.com/submit) in the navigation bar.
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/3.jpg)
 

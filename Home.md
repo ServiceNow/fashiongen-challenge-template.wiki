@@ -1,0 +1,40 @@
+# Welcome to the fashiongen-challenge-template wiki!
+
+## Dependencies
+
+You will need to [install docker](https://docs.docker.com/install/) and [install docker-compose](https://docs.docker.com/compose/install/).
+Those tools are needed to run the template on your machine locally. We use this template to be able to test if your submission will work on the evaluation system.
+
+## Quickstart
+ 
+1. To begin with your first evaluation, switch to the `gan` branch of this repo.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/2.jpg)
+
+2. Click on Clone or download and then click on Download zip.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/1.jpg)
+
+3. On the challenge's website (fashion-gen.com), login to your account and click on `Submit` in the navigation bar.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/3.jpg)
+
+4. On the submit page, click on choose your model package.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/5.jpg)
+
+5. Select the zip file that you have just downloaded form github.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/4.jpg)
+
+6. Enter a description to easily keep track of your submissions.
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/6.jpg)
+
+7. Click on the submit button. Your submission is queued on our evaluation system!
+
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/8.jpg)
+
+
+If you have any question related to this process, please contact us at fashion-gen@elementai.com.
+If you want to have an in depth overview of the template structure please look at the advanced tutorial page.

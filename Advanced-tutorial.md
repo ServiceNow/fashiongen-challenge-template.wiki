@@ -14,8 +14,8 @@ You will find the results in the `results` folder.
 
 If you can run your model on your local machine, you are ready to submit!
 
-## Structure of the template
-### Tree: 
+# Structure of the template
+## Tree: 
 ```bash
 .
 ├── Dockerfile
@@ -35,12 +35,12 @@ The `Dockerfile` and `docker-compose.yml` help define the environment and the in
 
 The `model.py` file loads the model and define how the `run.py` will interact with it. The `run.py` file run the model and save the images in the `results` folder.
 
-## Configure your environment in the `Dockerfile`
-### General info
+# Configure your environment in the `Dockerfile`
+## General info
 The evaluation system will build the image using this file prior to generating images.
 Because we run cpu instances when we run the evaluate service, make sure that you are installing **cpu versions** of the libraries when it applies (for example if you use tensorflow). If you don't, the evaluation will fail.
 We run an ubuntu based image in this template but you can use any public image as a base.
-### Python versions
+## Python versions
 We install commonly used versions of python for you to easily choose the version suited for your needs.
 ```
 RUN add-apt-repository -y ppa:deadsnakes/ppa && \
@@ -54,7 +54,7 @@ RUN add-apt-repository -y ppa:deadsnakes/ppa && \
         python3.6-dev
 ```
 When your code works and if you want to reduce the size of the docker image, remove the python versions you are not using.
-### Python packages
+## Python packages
 To install python dependencies, we use the `requirements.txt` file.
 ```
 ADD ./requirements.txt /tmp/requirements.txt
@@ -67,7 +67,7 @@ You are good to go, if you can build your image on your local machine using `doc
 ```
     docker-compose build generate
 ```
-### CPU vs GPU
+## CPU vs GPU
 We also recommend to use this template to train your models. Most of the time, you will want to use a GPU for training. To do so, you can create a new `Dockerfile.gpu` configuration file, a new `requirements-gpu.txt, and a new service in your `docker-compose.yml` configuration. Your `Dockerfile.gpu` can for example use the base: 
 ```
 FROM tensorflow/tensorflow:1.7.1-devel-gpu-py3

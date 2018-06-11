@@ -68,7 +68,7 @@ You are good to go, if you can build your image on your local machine using `doc
     docker-compose build generate
 ```
 ## CPU vs GPU
-We also recommend to use this template to train your models. Most of the time, you will want to use a GPU for training. To do so, you can create a new `Dockerfile.gpu` configuration file, a new `requirements-gpu.txt, and a new service in your `docker-compose.yml` configuration. Your `Dockerfile.gpu` can for example use the base: 
+We also recommend to use this template to train your models. Most of the time, you will want to use a GPU for training. To do so, you can create a new `Dockerfile.gpu` configuration file, a new `requirements-gpu.txt`, and a new service in your `docker-compose.yml` configuration. Your `Dockerfile.gpu` can for example use the base: 
 ```
 FROM tensorflow/tensorflow:1.7.1-devel-gpu-py3
 ```

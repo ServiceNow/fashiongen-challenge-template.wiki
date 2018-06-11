@@ -5,6 +5,9 @@
 You will need to [install docker](https://docs.docker.com/install/) and [install docker-compose](https://docs.docker.com/compose/install/).
 Those tools are needed to run the template on your machine locally. We use this template to be able to test if your submission will work on the evaluation system.
 
+## Submission format
+We expect you to send a zipped version of the modified template. The template should generate **1000 images** in the results folder.
+
 ## Quickstart
  
 1. To begin with your first evaluation, switch to the `gan` branch of this repo.

@@ -63,6 +63,17 @@ RUN pip2.7 install --no-cache-dir -r /tmp/requirements.txt && \
     pip3.6 install --no-cache-dir -r /tmp/requirements.txt
 ```
 You can define most of the python libraries using this file. However, if you need to install packages directly in the `Dockerfile` feel free to modify it and include the dependencies you need.
+
+## All other binaries needed to run your code (like weights of your models)
+For all other binaries you need to download, please include the logic in the build phase of your container.
+We block inbound and outbound traffic when we run your container. Here is an example of how to download the weights of the model we use in the `gan` branch of the template.
+```
+# Download model weights
+RUN mkdir /temp_model && \
+    cd /temp_model && \
+    wget 'https://github.com/tboquet/deep-learning-models/releases/download/v0.1alpha/dcgan_generator_128_128.h5'
+```
+
 You are good to go, if you can build your image on your local machine using `docker-compose` with this command:
 ```
     docker-compose build generate

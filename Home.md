@@ -18,23 +18,25 @@ We expect you to send a zipped version of the modified template. The template sh
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/1.jpg)
 
-3. On the challenge's website ([fashion-gen.com](http://www.fashion-gen.com)), login to your account and click on [Submit](http://www.fashion-gen.com/submit) in the navigation bar.
+3. Set up Docker on your local machine. You can follow Part 1 of the [Getting Started guide](https://docs.docker.com/get-started/) from Docker to help
+
+4. Build the Docker image on your local machine. You can follow Part 2 of the [Getting Started guide](https://docs.docker.com/get-started/part2/) from Docker to help
+
+5. Upload the image to a public repo like Docker Hub. You can follow the [Repositories guide](https://docs.docker.com/docker-hub/repos/) from Docker to help
+
+6. On the challenge's website ([fashion-gen.com](http://www.fashion-gen.com)), login to your account and click on [Submit](http://www.fashion-gen.com/submit) in the navigation bar.
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/3.jpg)
 
-4. On the submit page, click on choose your model package.
+7. On the submit page, copy the name of your image into the text box.
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/5.jpg)
 
-5. Select the zip file that you have just downloaded form github.
-
-![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/4.jpg)
-
-6. Enter a description to easily keep track of your submissions.
+8. Enter a description to easily keep track of your submissions.
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/6.jpg)
 
-7. Click on the submit button. Your submission is queued on our evaluation system!
+9. Click on the submit button. Your submission is queued on our evaluation system!
 
 ![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/8.jpg)
 

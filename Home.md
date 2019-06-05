@@ -34,11 +34,9 @@ We expect you to send a zipped version of the modified template. The template sh
 
 8. Enter a description to easily keep track of your submissions.
 
-![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/6.jpg)
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/8.png)
 
 9. Click on the submit button. Your submission is queued on our evaluation system!
-
-![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/8.jpg)
 
 
 If you have any question related to this process, please contact us at fashion-gen@elementai.com.

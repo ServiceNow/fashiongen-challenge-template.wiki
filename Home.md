@@ -30,7 +30,7 @@ We expect you to send a zipped version of the modified template. The template sh
 
 7. On the submit page, copy the name of your image into the text box.
 
-![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/5.jpg)
+![gan branch](https://s3.amazonaws.com/fashiongen-tutorial/7.png)
 
 8. Enter a description to easily keep track of your submissions.
 
